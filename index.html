@@ -1,165 +1,25 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#6557e8">
-<title>تحدّى عقلك | Challenge Your Brain</title>
-<link rel="manifest" href="manifest.webmanifest">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#321064"><title>IMAGIO | Creative Digital Studio</title>
 <style>
-:root{--bg:#f5f4ff;--card:#fff;--ink:#24213d;--muted:#77748f;--primary:#6557e8;--primary2:#8d7cff;--pink:#ff6fae;--mint:#42cdb0;--gold:#ffbf47;--line:#ebe9f7;--shadow:0 14px 36px #40378a14}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 90% 0,#e9e5ff 0,transparent 30%),var(--bg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);min-height:100vh}
-button{font:inherit;cursor:pointer;border:0}button:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}
-.app{max-width:760px;margin:auto;padding:18px 16px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 20px}
-.brand{display:flex;align-items:center;gap:10px}.logo{width:46px;height:46px;border-radius:16px;background:linear-gradient(135deg,var(--primary),var(--pink));display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 8px 20px #6557e844}
-.brand strong{display:block;font-size:17px}.brand small{color:var(--muted);font-size:11px}.top-actions{display:flex;gap:8px}.pill{border:1px solid var(--line);background:white;padding:9px 12px;border-radius:14px;color:var(--ink);font-weight:700}
-.hero{background:linear-gradient(125deg,#6557e8,#8979ff 60%,#a48bff);border-radius:27px;padding:24px;color:white;position:relative;overflow:hidden;box-shadow:0 16px 30px #6557e833}
-.hero:after{content:"✦";position:absolute;font-size:130px;opacity:.12;left:12px;top:-34px}.hero h1{font-size:clamp(25px,6vw,36px);margin:0 0 7px}.hero p{margin:0;color:#eeebff;max-width:440px;line-height:1.7}.hero .mini{display:inline-block;background:#ffffff24;border:1px solid #ffffff44;border-radius:30px;padding:6px 11px;margin-bottom:13px;font-size:12px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0 22px}.stat{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:13px 10px;text-align:center;box-shadow:var(--shadow)}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:var(--muted)}
-.section-title{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 11px}.section-title h2{font-size:17px;margin:0}.section-title small{color:var(--muted)}
-.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mode{background:white;border:1px solid var(--line);border-radius:21px;padding:17px;text-align:right;box-shadow:var(--shadow);transition:.18s}.mode:active{transform:scale(.98)}.mode .emoji{font-size:27px;display:block;margin-bottom:9px}.mode b{display:block;font-size:15px}.mode small{display:block;color:var(--muted);margin-top:5px;line-height:1.5}.mode.primary{background:#f0edff;border-color:#dcd6ff}.mode.daily{background:#fff6e4;border-color:#ffe4a9}
-.progress-card{background:white;border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}.progress-head{display:flex;justify-content:space-between;font-size:13px;font-weight:700}.bar{height:9px;border-radius:20px;background:#eeecf8;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--mint),#8cdbbc);border-radius:20px}
-.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:var(--shadow);margin-top:14px}.back{background:transparent;color:var(--muted);font-weight:700;padding:4px 0 13px}.tag{display:inline-block;background:#f0edff;color:var(--primary);padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800}.question{font-size:clamp(21px,5vw,27px);line-height:1.5;margin:16px 0}.answers{display:grid;gap:10px}.answer{background:#faf9ff;border:1.5px solid var(--line);padding:14px;border-radius:15px;text-align:start;font-weight:700;color:var(--ink)}.answer.correct{background:#e8fbf5;border-color:var(--mint);color:#137c66}.answer.wrong{background:#fff0f5;border-color:var(--pink);color:#b73568}.answer:disabled{cursor:default}.feedback{min-height:26px;font-weight:700;margin:12px 0 2px}.controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.cta{background:var(--primary);color:white;padding:13px 17px;border-radius:15px;font-weight:800;flex:1}.secondary{background:#f0edff;color:var(--primary);padding:13px 15px;border-radius:15px;font-weight:800}.muted{color:var(--muted);font-size:13px;line-height:1.6}.hidden{display:none!important}.choice-row{display:flex;gap:9px;margin:14px 0}.field{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px;font:inherit;background:#fbfaff;color:var(--ink);margin:7px 0 12px}.player-score{display:flex;justify-content:space-between;background:#f7f5ff;border-radius:13px;padding:10px 12px;margin:8px 0;font-weight:700}.result{text-align:center;padding:20px 8px}.result .big{font-size:55px}.result h2{margin:7px}.footer{text-align:center;color:#aaa6bd;font-size:11px;margin:24px 0 0}
-[dir=ltr] .mode,[dir=ltr] .back{text-align:left}
-@media(max-width:430px){.app{padding:12px}.hero{padding:20px}.modes{gap:9px}.mode{padding:14px}.stat{padding:10px 5px}}
-</style>
-</head>
-<body>
-<div class="app">
-<header class="top">
- <div class="brand"><div class="logo">🧠</div><div><strong id="brandTitle">تحدّى عقلك</strong><small>CHALLENGE YOUR BRAIN</small></div></div>
- <div class="top-actions"><button class="pill" id="langBtn" aria-label="Change language">EN</button><button class="pill" id="soundBtn" aria-label="Sound">🔊</button></div>
-</header>
-<main id="home">
- <section class="hero"><span class="mini" id="heroMini">✨ فكّر، اكتشف، وتحدّى نفسك</span><h1 id="heroTitle">جاهز تختبر ذكاءك؟</h1><p id="heroDesc">ألغاز ممتعة وتحديات متجددة… كل إجابة تقرّبك من القمة!</p></section>
- <section class="stats"><div class="stat"><b id="coinCount">🪙 20</b><span data-ar="عملاتك" data-en="Your coins">عملاتك</span></div><div class="stat"><b id="starCount">⭐ 0</b><span data-ar="نجومك" data-en="Your stars">نجومك</span></div><div class="stat"><b id="levelCount">1 / 100</b><span data-ar="المستوى" data-en="Level">المستوى</span></div></section>
- <div class="section-title"><h2 id="modesTitle">اختر طريقة اللعب</h2><small id="modesHint">ابدأ مغامرتك</small></div>
- <section class="modes">
-  <button class="mode primary" id="soloBtn"><span class="emoji">🧩</span><b id="soloTitle">اللعب الفردي</b><small id="soloDesc">100 مستوى من السهل إلى الأصعب</small></button>
-  <button class="mode" id="duelBtn"><span class="emoji">⚔️</span><b id="duelTitle">تحدّي الأصدقاء</b><small id="duelDesc">لاعبان، جولة واحدة، وفائز واحد</small></button>
-  <button class="mode daily" id="dailyBtn"><span class="emoji">📅</span><b id="dailyTitle">تحدّي اليوم</b><small id="dailyDesc">لغز يومي خاص — جرّب حظك!</small></button>
-  <button class="mode" id="howBtn"><span class="emoji">💡</span><b id="howTitle">كيف ألعب؟</b><small id="howDesc">القواعد والنجوم والتلميحات</small></button>
- </section>
- <div class="section-title"><h2 id="progressTitle">تقدّمك</h2><small id="progressText">استمر، أنت تتطور!</small></div>
- <section class="progress-card"><div class="progress-head"><span id="progressLabel">المستويات المكتملة</span><span id="progressNum">0 / 100</span></div><div class="bar"><i id="progressBar" style="width:0%"></i></div></section>
-</main>
-<section id="game" class="hidden">
- <button class="back" id="homeBtn">← الرئيسية</button>
- <div class="panel">
-  <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="tag" id="gameTag">المستوى 1</span><span class="tag" id="gameMeta">⭐ +10</span></div>
-  <div id="duelScores" class="hidden"></div>
-  <h2 class="question" id="questionText"></h2><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div>
-  <div class="controls"><button class="secondary" id="hintBtn">💡 تلميح (5 🪙)</button><button class="cta hidden" id="nextBtn">التالي ←</button></div>
- </div>
-</section>
-<section id="setup" class="hidden">
- <button class="back" id="setupBack">← الرئيسية</button><div class="panel"><span class="tag" id="setupTag">تحدّي الأصدقاء</span><h2 id="setupTitle">مين رح يتحدّى؟</h2><p class="muted" id="setupDesc">اكتب أسماء اللاعبين. كل لاعب يجاوب 5 أسئلة بالتناوب.</p>
- <label id="p1Label">اسم اللاعب الأول</label><input class="field" id="p1" maxlength="18" value="اللاعب الأول">
- <label id="p2Label">اسم اللاعب الثاني</label><input class="field" id="p2" maxlength="18" value="اللاعب الثاني">
- <button class="cta" id="startDuel">ابدأ المنافسة ⚔️</button></div>
-</section>
-<section id="result" class="hidden"><div class="panel result"><div class="big" id="resultEmoji">🏆</div><h2 id="resultTitle">أحسنت!</h2><p id="resultDesc" class="muted"></p><div id="resultExtra"></div><button class="cta" id="resultHome">العودة للرئيسية</button></div></section>
-<section id="help" class="hidden"><button class="back" id="helpBack">← الرئيسية</button><div class="panel"><h2 id="helpTitle">كيف تلعب؟</h2><p id="helpText" class="muted">اختر الإجابة الصحيحة لتحصل على نقاط ونجوم. كل مستوى أصعب قليلًا من السابق. التلميح يكشف معلومة تساعدك مقابل 5 عملات. في تحدّي الأصدقاء، يتناوب لاعبان على الإجابة، وصاحب النقاط الأعلى يفوز.</p></div></section>
-<div class="footer">Challenge Your Brain · Version 2.0</div>
-</div>
+:root{--p:#5521a5;--pink:#e85ca8;--ink:#241638;--bg:#fbf7ff}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink)}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}header{position:sticky;top:0;background:#fffE;backdrop-filter:blur(12px);z-index:2;border-bottom:1px solid #eee}nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:14px}.brand{font-size:27px;font-weight:900;color:var(--p)}.brand span{color:var(--pink)}nav .links{display:flex;gap:18px;font-weight:700}.lang{background:white;border:1px solid #ddd;border-radius:12px;padding:8px 12px}.hero{padding:58px 0;color:white;background:radial-gradient(circle at 10% 20%,#ef8ac4,transparent 28%),linear-gradient(125deg,#321064,#7438b9 60%,#df5ca8)}.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center}.tag,.pill{display:inline-block;background:#ffffff24;border:1px solid #ffffff55;border-radius:99px;padding:7px 12px;font-weight:800}h1{font-size:clamp(38px,6vw,65px);line-height:1.15;margin:18px 0}.hero p{font-size:19px;line-height:1.8;color:#f5eaff}.btn{display:inline-block;padding:13px 20px;border-radius:14px;background:white;color:var(--p);font-weight:900;margin:8px 8px 0 0}.btn.alt{background:#ffffff18;color:white;border:1px solid #ffffff70}.art{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:18px;border-radius:25px;background:#ffffff24;border:1px solid #ffffff55;transform:rotate(-2deg)}.tile{padding:18px;border-radius:18px;min-height:125px;display:flex;flex-direction:column;justify-content:space-between;font-weight:900}.tile b{font-size:25px}.t1{background:linear-gradient(140deg,#ff9d45,#e94d83)}.t2{background:linear-gradient(140deg,#211433,#6530aa)}.t3{background:linear-gradient(140deg,#1676bd,#6541c7)}.t4{background:linear-gradient(140deg,#f07eb7,#f2a85a)}section{padding:52px 0}.heading{margin-bottom:22px}.heading h2{font-size:32px;margin:0}.heading p,.card p{color:#786e83;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid #eee6f6;border-radius:20px;padding:20px}.ico{font-size:30px}.portfolio{display:grid;grid-template-columns:1fr 1fr;gap:16px}.work{min-height:235px;border-radius:23px;overflow:hidden;color:white;display:flex;background:linear-gradient(110deg,#25143c,#63318b)}.copy{padding:22px;flex:1;display:flex;flex-direction:column;justify-content:center}.copy h3{font-size:29px;margin:12px 0}.copy p{color:#eee2f6;line-height:1.6}.visual{width:38%;display:grid;place-items:center;font-size:78px;background:radial-gradient(circle,#ffd27c,#e65d3c 70%,#542050)}.fashion{background:linear-gradient(110deg,#44205d,#9e4ba2)}.game{background:linear-gradient(110deg,#12365d,#5833a3)}.digital{background:linear-gradient(110deg,#793c70,#c66c9c)}.contact{border-radius:25px;padding:28px;background:linear-gradient(120deg,#2d1155,#6d2db1);color:white;display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact p{color:#e8dcf4;line-height:1.7}form{display:grid;gap:10px}input,textarea,select{font:inherit;padding:12px;border-radius:11px;border:1px solid #ffffff55;background:#ffffff12;color:white;width:100%}input::placeholder,textarea::placeholder{color:#e4d8f0}select option{color:#222}textarea{min-height:90px}.submit{background:linear-gradient(90deg,#ff9b45,#ffce72);padding:14px;border:0;border-radius:12px;font-weight:900;color:#32164c}footer{text-align:center;padding:25px;color:#786e83;font-size:14px}@media(max-width:720px){nav .links{display:none}.heroGrid,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.portfolio{grid-template-columns:1fr}.visual{font-size:60px}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="#">✦ IMAGIO<span>.</span></a><div class="links"><a href="#services">خدماتنا</a><a href="#work">معرض الأعمال</a><a href="#about">من نحن</a><a href="#contact">اطلب خدمة</a></div><button class="lang" id="lang">English</button></nav></div></header>
+<main><section class="hero"><div class="wrap heroGrid"><div><span class="tag" data-ar="استوديو إبداعي رقمي" data-en="Creative Digital Studio">استوديو إبداعي رقمي</span><h1 data-ar="أفكارك، نصنع لها حضورًا رقميًا." data-en="Your ideas deserve a digital presence.">أفكارك، نصنع لها حضورًا رقميًا.</h1><p data-ar="تصميم إعلانات، محتوى للسوشيال ميديا، أفكار فيديو، ومنتجات رقمية — كلها في مكان واحد." data-en="Ad design, social media content, video concepts, and digital products — all in one place.">تصميم إعلانات، محتوى للسوشيال ميديا، أفكار فيديو، ومنتجات رقمية — كلها في مكان واحد.</p><a class="btn" href="#work" data-ar="شاهدي أعمالنا" data-en="Explore our work">شاهدي أعمالنا</a><a class="btn alt" href="#contact" data-ar="ابدئي طلبك" data-en="Start a project">ابدئي طلبك</a></div><div class="art"><div class="tile t1"><small>01 / DESIGN</small><b>Visual<br>Stories</b></div><div class="tile t2"><small>02 / VIDEO</small><b>Make it<br>Move</b></div><div class="tile t3"><small>03 / DIGITAL</small><b>Smart<br>Ideas</b></div><div class="tile t4"><small>04 / SOCIAL</small><b>Stand<br>Out</b></div></div></div></section>
+<section id="services"><div class="wrap"><div class="heading"><h2 data-ar="خدمات IMAGIO" data-en="What we create">خدمات IMAGIO</h2><p data-ar="مساحة واحدة لأفكار متعددة." data-en="One studio, many creative possibilities.">مساحة واحدة لأفكار متعددة.</p></div><div class="grid">
+<div class="card"><div class="ico">🎨</div><h3 data-ar="تصميم إعلاني" data-en="Ad Design">تصميم إعلاني</h3><p data-ar="تصاميم جذابة للمطاعم والمتاجر والمشاريع الصغيرة." data-en="Eye-catching visuals for restaurants, shops, and small businesses.">تصاميم جذابة للمطاعم والمتاجر والمشاريع الصغيرة.</p></div>
+<div class="card"><div class="ico">📱</div><h3 data-ar="محتوى السوشيال ميديا" data-en="Social Media Content">محتوى السوشيال ميديا</h3><p data-ar="منشورات وأفكار حملات تساعد علامتك على الظهور." data-en="Posts and campaign ideas that help your brand stand out.">منشورات وأفكار حملات تساعد علامتك على الظهور.</p></div>
+<div class="card"><div class="ico">🎬</div><h3 data-ar="أفكار وفيديوهات قصيرة" data-en="Short Video Concepts">أفكار وفيديوهات قصيرة</h3><p data-ar="سيناريوهات ومفاهيم مرئية مناسبة لريلز وتيك توك." data-en="Visual concepts and scripts for Reels and TikTok.">سيناريوهات ومفاهيم مرئية مناسبة لريلز وتيك توك.</p></div>
+<div class="card"><div class="ico">🧩</div><h3 data-ar="منتجات رقمية" data-en="Digital Products">منتجات رقمية</h3><p data-ar="قوالب ومنظمات وملفات رقمية قابلة للتخصيص." data-en="Customizable templates, planners, and digital files.">قوالب ومنظمات وملفات رقمية قابلة للتخصيص.</p></div>
+<div class="card"><div class="ico">✨</div><h3 data-ar="صور بالذكاء الاصطناعي" data-en="AI-assisted Visuals">صور بالذكاء الاصطناعي</h3><p data-ar="أفكار بصرية إبداعية بمساعدة أدوات الذكاء الاصطناعي." data-en="Creative visual concepts using AI-assisted tools.">أفكار بصرية إبداعية بمساعدة أدوات الذكاء الاصطناعي.</p></div>
+<div class="card"><div class="ico">💡</div><h3 data-ar="أفكار للعلامات التجارية" data-en="Brand Concepts">أفكار للعلامات التجارية</h3><p data-ar="اتجاهات لونية وأفكار أولية تمنح المشروع طابعًا واضحًا." data-en="Color directions and starter concepts for a clear brand feel.">اتجاهات لونية وأفكار أولية تمنح المشروع طابعًا واضحًا.</p></div></div></div></section>
+<section id="work"><div class="wrap"><div class="heading"><h2 data-ar="معرض الأعمال" data-en="Selected work">معرض الأعمال</h2><p data-ar="نماذج إبداعية أولية من استوديو IMAGIO." data-en="Creative sample concepts from IMAGIO studio.">نماذج إبداعية أولية من استوديو IMAGIO.</p></div><div class="portfolio">
+<article class="work"><div class="copy"><span class="pill">RESTAURANT PROMO</span><h3>Delicious<br>Food</h3><p data-ar="طعم يجمعنا… ولقمة بتسعد يومك." data-en="Good food. Great mood.">طعم يجمعنا… ولقمة بتسعد يومك.</p><b>🍟 ORDER • ENJOY • REPEAT</b></div><div class="visual">🍔</div></article>
+<article class="work fashion"><div class="copy"><span class="pill">FASHION CAMPAIGN</span><h3>New<br>Collection</h3><p data-ar="أناقتك… بطريقتك." data-en="Your style, your story.">أناقتك… بطريقتك.</p><b>STYLE / 2026</b></div><div class="visual" style="background:linear-gradient(145deg,#d8b4e8,#6b348c)">👗</div></article>
+<article class="work game"><div class="copy"><span class="pill">APP CONCEPT</span><h3>Challenge<br>Your Brain</h3><p>THINK • PLAY • WIN</p><b>🧠 PUZZLE TIME</b></div><div class="visual" style="background:linear-gradient(145deg,#62b5ed,#30206d)">🧩</div></article>
+<article class="work digital"><div class="copy"><span class="pill">DIGITAL PRODUCT</span><h3>Daily<br>Planner</h3><p data-ar="خططي بذكاء، وعيشي يومك ببساطة." data-en="Plan smart. Live better.">خططي بذكاء، وعيشي يومك ببساطة.</p><b>YOUR DAY, ORGANIZED</b></div><div class="visual" style="background:linear-gradient(145deg,#ffd0e6,#a64d91)">📒</div></article></div></div></section>
+<section id="about"><div class="wrap"><div class="heading"><h2 data-ar="عن IMAGIO" data-en="About IMAGIO">عن IMAGIO</h2><p data-ar="نحوّل الأفكار إلى تجارب رقمية جميلة وعملية." data-en="Turning ideas into thoughtful digital experiences.">نحوّل الأفكار إلى تجارب رقمية جميلة وعملية.</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><span class="tag">LET'S CREATE</span><h2 data-ar="عندك فكرة مشروع؟" data-en="Have a project in mind?">عندك فكرة مشروع؟</h2><p data-ar="اكتبي تفاصيل طلبك، وسيتم تجهيز رسالة يمكنك إرسالها عبر بريدك." data-en="Share a few details and prepare a project inquiry email.">اكتبي تفاصيل طلبك، وسيتم تجهيز رسالة يمكنك إرسالها عبر بريدك.</p></div><form id="request"><input id="name" required placeholder="اسمك / Your name"><select id="service"><option>تصميم إعلان / Ad design</option><option>محتوى سوشيال ميديا / Social media</option><option>فيديو قصير / Short video</option><option>منتج رقمي / Digital product</option><option>خدمة أخرى / Other</option></select><textarea id="details" required placeholder="احكي لنا عن فكرتك / Tell us about your idea"></textarea><input id="email" type="email" placeholder="بريدك الإلكتروني (اختياري)"><button class="submit">جهّزي رسالة الطلب ✉️</button><small>سيتم فتح تطبيق البريد على جهازك؛ لا يتم تخزين البيانات في هذا الموقع.</small></form></div></div></section></main><footer>✦ IMAGIO Creative Digital Studio · Ideas into Digital Experiences · © 2026</footer>
 <script>
-const $=id=>document.getElementById(id);
-let lang=localStorage.getItem('cb_lang')||'ar', sound=true;
-let data=JSON.parse(localStorage.getItem('cb_save')||'null')||{coins:20,stars:0,level:1,done:[]};
-let mode='solo', questions=[], index=0, answered=false, duel={names:[],scores:[0,0],turn:0,round:0};
-const bank=[
- {q:['ما العدد التالي؟ 2، 4، 6، 8، ؟','What comes next? 2, 4, 6, 8, ?'],a:['9','10','12','14'],c:1,h:['نزيد 2 كل مرة.','Add 2 each time.']},
- {q:['شيء له أسنان ولا يعض، ما هو؟','What has teeth but cannot bite?'],a:['المشط / A comb','الأسد / A lion','المفتاح / A key','الكتاب / A book'],c:0,h:['نستخدمه لترتيب الشعر.','It helps arrange your hair.']},
- {q:['إذا كان اليوم الاثنين، فما اليوم بعد 3 أيام؟','If today is Monday, what day is it in 3 days?'],a:['الثلاثاء / Tuesday','الأربعاء / Wednesday','الخميس / Thursday','الجمعة / Friday'],c:2,h:['ابدأ من الاثنين وعدّ ثلاثة أيام.','Count three days after Monday.']},
- {q:['أيّها لا ينتمي للمجموعة؟','Which one does not belong?'],a:['تفاحة / Apple','موز / Banana','جزر / Carrot','عنب / Grapes'],c:2,h:['ثلاثة فواكه وواحد من الخضار.','Three are fruits; one is a vegetable.']},
- {q:['كم ضلعًا للمثلث؟','How many sides does a triangle have?'],a:['2','3','4','5'],c:1,h:['اسمه يعطيك فكرة!','Its name gives you a clue!']},
- {q:['ما نصف العدد 18؟','What is half of 18?'],a:['6','8','9','12'],c:2,h:['18 ÷ 2.','18 divided by 2.']},
- {q:['أكمل النمط: أحمر، أزرق، أحمر، أزرق، ؟','Complete: Red, Blue, Red, Blue, ?'],a:['أخضر / Green','أحمر / Red','أصفر / Yellow','أزرق / Blue'],c:1,h:['النمط يتناوب بين لونين.','The pattern alternates between two colors.']},
- {q:['لديك 3 صناديق وفي كل صندوق كرتان. كم كرة؟','3 boxes have 2 balls each. How many balls?'],a:['5','6','8','9'],c:1,h:['3 × 2.','Multiply 3 by 2.']},
- {q:['ما الحرف الذي يأتي بعد D؟','Which letter comes after D?'],a:['C','E','F','G'],c:1,h:['تابع ترتيب الأبجدية الإنجليزية.','Continue the English alphabet.']},
- {q:['أي رقم مختلف: 11، 13، 15، 17؟','Which number is different: 11, 13, 15, 17?'],a:['11','13','15','17'],c:2,h:['ثلاثة أعداد فردية أولية.','Three are odd prime numbers.']},
- {q:['إذا كانت الساعة 3:00، فكم تصبح بعد ساعتين؟','It is 3:00. What time is it in 2 hours?'],a:['4:00','5:00','6:00','7:00'],c:1,h:['أضف ساعتين إلى الثالثة.','Add two hours to three.']},
- {q:['ما الشيء الذي يزداد كلما أخذت منه؟','What gets bigger the more you take away?'],a:['حفرة / A hole','حقيبة / A bag','كتاب / A book','شجرة / A tree'],c:0,h:['فكّر في شيء تحفره.','Think of something you dig.']}
-];
-function tr(ar,en){return lang==='ar'?ar:en}
-function save(){localStorage.setItem('cb_save',JSON.stringify(data));updateHome()}
-function updateHome(){
- $('coinCount').textContent='🪙 '+data.coins;$('starCount').textContent='⭐ '+data.stars;$('levelCount').textContent=Math.min(data.level,100)+' / 100';
- $('progressNum').textContent=data.done.length+' / 100';$('progressBar').style.width=(data.done.length)+'%';
-}
-function show(which){['home','game','setup','result','help'].forEach(x=>$(x).classList.toggle('hidden',x!==which));}
-function setLanguage(){
- document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';$('langBtn').textContent=lang==='ar'?'EN':'عربي';
- const map={
- heroMini:['✨ فكّر، اكتشف، وتحدّى نفسك','✨ Think, discover, and challenge yourself'],heroTitle:['جاهز تختبر ذكاءك؟','Ready to test your brain?'],heroDesc:['ألغاز ممتعة وتحديات متجددة… كل إجابة تقرّبك من القمة!','Fun puzzles and fresh challenges… every answer takes you closer to the top!'],
- modesTitle:['اختر طريقة اللعب','Choose your game mode'],modesHint:['ابدأ مغامرتك','Start your adventure'],soloTitle:['اللعب الفردي','Solo mode'],soloDesc:['100 مستوى من السهل إلى الأصعب','100 levels from easy to hard'],duelTitle:['تحدّي الأصدقاء','Friend challenge'],duelDesc:['لاعبان، جولة واحدة، وفائز واحد','Two players, one round, one winner'],dailyTitle:['تحدّي اليوم','Daily challenge'],dailyDesc:['لغز يومي خاص — جرّب حظك!','A special daily puzzle — give it a try!'],howTitle:['كيف ألعب؟','How to play'],howDesc:['القواعد والنجوم والتلميحات','Rules, stars, and hints'],progressTitle:['تقدّمك','Your progress'],progressText:['استمر، أنت تتطور!','Keep going, you are improving!'],progressLabel:['المستويات المكتملة','Levels completed'],homeBtn:['← الرئيسية','← Home'],hintBtn:['💡 تلميح (5 🪙)','💡 Hint (5 🪙)'],nextBtn:['التالي ←','Next →'],resultHome:['العودة للرئيسية','Back to home'],helpTitle:['كيف تلعب؟','How to play'],setupTitle:['مين رح يتحدّى؟','Who is competing?'],setupDesc:['اكتب أسماء اللاعبين. كل لاعب يجاوب 5 أسئلة بالتناوب.','Enter player names. Each player answers 5 questions in turn.'],p1Label:['اسم اللاعب الأول','Player 1 name'],p2Label:['اسم اللاعب الثاني','Player 2 name'],startDuel:['ابدأ المنافسة ⚔️','Start the duel ⚔️']
- };
- Object.keys(map).forEach(id=>$(id).textContent=tr(...map[id]));
- $('helpText').textContent=tr('اختر الإجابة الصحيحة لتحصل على نقاط ونجوم. كل مستوى أصعب قليلًا من السابق. التلميح يكشف معلومة تساعدك مقابل 5 عملات. في تحدّي الأصدقاء، يتناوب لاعبان على الإجابة، وصاحب النقاط الأعلى يفوز.','Choose the correct answer to earn points and stars. Each level gets a little harder. A hint reveals a helpful clue for 5 coins. In friend challenge, two players take turns; the player with the most points wins.');
- $('setupTag').textContent=tr('تحدّي الأصدقاء','Friend challenge');$('setupBack').textContent=tr('← الرئيسية','← Home');$('helpBack').textContent=tr('← الرئيسية','← Home');
-}
-function makeQuestion(n, daily=false){
- let base=bank[(n-1)%bank.length], q={...base};
- // Increase difficulty through simple arithmetic variants after the starter bank.
- if(n>12){
-  let x=n+7, type=n%4;
-  if(type===0){q={q:[`ما العدد التالي؟ ${x}، ${x+3}، ${x+6}، ؟`,`What comes next? ${x}, ${x+3}, ${x+6}, ?`],a:[String(x+7),String(x+9),String(x+10),String(x+12)],c:1,h:['أضف 3 في كل مرة.','Add 3 each time.']};}
-  else if(type===1){q={q:[`كم يساوي ${x} + ${n}?`,`What is ${x} + ${n}?`],a:[String(x+n-1),String(x+n),String(x+n+1),String(x+n+2)],c:1,h:['اجمع العددين.','Add the two numbers.']};}
-  else if(type===2){q={q:[`ما ناتج ${x+10} - ${n}?`,`What is ${x+10} - ${n}?`],a:[String(x-1),String(x),String(x+1),String(x+2)],c:1,h:['اطرح العدد الأصغر.','Subtract the smaller number.']};}
-  else {q={q:[`إذا كان معك ${n} قطع وأخذت ${Math.max(2,n%5+1)} أخرى، كم يصبح المجموع؟`,`You have ${n} tokens and get ${Math.max(2,n%5+1)} more. How many?`],a:[String(n+Math.max(2,n%5+1)-1),String(n+Math.max(2,n%5+1)),String(n+Math.max(2,n%5+1)+1),String(n+Math.max(2,n%5+1)+2)],c:1,h:['اجمع ما لديك مع ما حصلت عليه.','Add what you have to what you got.']};}
- }
- return q;
-}
-function startSolo(daily=false){
- mode=daily?'daily':'solo';index=0;answered=false;
- if(daily){let d=new Date();let seed=Number(''+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2));questions=[makeQuestion(seed%100+1,true)];}
- else {questions=[makeQuestion(data.level)];}
- show('game');renderQuestion();
-}
-function renderQuestion(){
- answered=false;let q=questions[index];$('gameTag').textContent=mode==='solo'?tr('المستوى ','Level ')+data.level+' / 100':mode==='daily'?tr('تحدّي اليوم','Daily challenge'):tr('السؤال ','Question ')+(duel.round+1)+' / 10';
- $('gameMeta').textContent=mode==='duel'?'⚔️ '+duel.names[duel.turn]:'⭐ +10';
- $('duelScores').classList.toggle('hidden',mode!=='duel');
- if(mode==='duel')$('duelScores').innerHTML=duel.names.map((n,i)=>`<div class="player-score"><span>${i===duel.turn?'▶ ':''}${escapeHtml(n)}</span><span>${duel.scores[i]} pts</span></div>`).join('');
- $('questionText').textContent=q.q[lang==='ar'?0:1];$('answers').innerHTML='';
- q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>choose(i,b);$('answers').appendChild(b)});
- $('feedback').textContent='';$('nextBtn').classList.add('hidden');$('hintBtn').disabled=false;$('hintBtn').textContent=tr('💡 تلميح (5 🪙)','💡 Hint (5 🪙)');
-}
-function choose(i,btn){
- if(answered)return;answered=true;let q=questions[index],correct=i===q.c;
- [...$('answers').children].forEach((b,j)=>{b.disabled=true;if(j===q.c)b.classList.add('correct')});
- if(!correct)btn.classList.add('wrong');
- if(mode==='duel'){if(correct)duel.scores[duel.turn]+=10;duel.round++;$('feedback').textContent=correct?tr('إجابة صحيحة! +10 نقاط','Correct! +10 points'):tr('ليست صحيحة، بالتوفيق في السؤال التالي!','Not quite — good luck on the next question!');}
- else if(correct){
-  data.coins+=3;data.stars+=1;
-  if(mode==='solo'&&!data.done.includes(data.level)){data.done.push(data.level);data.level=Math.min(100,data.level+1)}
-  save();$('feedback').textContent=tr('ممتاز! +3 عملات ونجمة ⭐','Excellent! +3 coins and a star ⭐');
- }else $('feedback').textContent=tr('حاول مرة أخرى في المستوى القادم!','Keep trying on the next level!');
- $('nextBtn').classList.remove('hidden');$('nextBtn').textContent=mode==='duel'?tr('السؤال التالي ←','Next question →'):mode==='daily'?tr('إنهاء التحدّي','Finish challenge'):tr('التالي ←','Next →');
-}
-function hint(){
- if(answered)return;if(data.coins<5){$('feedback').textContent=tr('عملاتك غير كافية للتلميح.','Not enough coins for a hint.');return}
- data.coins-=5;save();$('hintBtn').disabled=true;$('feedback').textContent='💡 '+questions[index].h[lang==='ar'?0:1];
-}
-function next(){
- if(mode==='duel'){
-  if(duel.round>=10){finishDuel();return}
-  duel.turn=1-duel.turn;questions=[makeQuestion(duel.round+duel.round*3+2)];renderQuestion();return;
- }
- if(mode==='daily'||mode==='solo'){show('result');$('resultEmoji').textContent='🎉';$('resultTitle').textContent=tr('أحسنت!','Well done!');$('resultDesc').textContent=mode==='daily'?tr('أنهيت تحدّي اليوم. ارجع غدًا للغز جديد!','You finished today’s challenge. Come back tomorrow for a new puzzle!'):tr('تقدّمك محفوظ. استمر في تحدّي عقلك!','Your progress is saved. Keep challenging your brain!');$('resultExtra').textContent=mode==='solo'?tr('المستوى التالي: ','Next level: ')+data.level:'';return;}
-}
-function finishDuel(){
- show('result');let [a,b]=duel.scores;let tie=a===b;let winner=a>b?duel.names[0]:duel.names[1];$('resultEmoji').textContent=tie?'🤝':'🏆';$('resultTitle').textContent=tie?tr('تعادل رائع!','A great tie!'):tr('الفائز هو '+winner+'!','The winner is '+winner+'!');$('resultDesc').textContent=tr('النتيجة: ','Final score: ')+duel.names[0]+' '+a+' — '+duel.names[1]+' '+b;
-}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('langBtn').onclick=()=>{lang=lang==='ar'?'en':'ar';localStorage.setItem('cb_lang',lang);setLanguage();updateHome()};
-$('soundBtn').onclick=()=>{sound=!sound;$('soundBtn').textContent=sound?'🔊':'🔇'};
-$('soloBtn').onclick=()=>startSolo(false);$('dailyBtn').onclick=()=>startSolo(true);
-$('duelBtn').onclick=()=>show('setup');$('howBtn').onclick=()=>show('help');
-$('homeBtn').onclick=$('setupBack').onclick=$('helpBack').onclick=$('resultHome').onclick=()=>show('home');
-$('hintBtn').onclick=hint;$('nextBtn').onclick=next;
-$('startDuel').onclick=()=>{duel={names:[$('p1').value.trim()||tr('اللاعب الأول','Player 1'),$('p2').value.trim()||tr('اللاعب الثاني','Player 2')],scores:[0,0],turn:0,round:0};mode='duel';questions=[makeQuestion(2)];show('game');renderQuestion()};
-setLanguage();updateHome();
-if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
-</script>
-</body></html>
+let en=false;document.getElementById('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('lang').textContent=en?'العربية':'English';document.querySelectorAll('[data-ar]').forEach(x=>x.textContent=en?x.dataset.en:x.dataset.ar)};
+document.getElementById('request').onsubmit=e=>{e.preventDefault();let b='Name: '+name.value+'\nService: '+service.value+'\nDetails: '+details.value+'\nEmail: '+email.value;location.href='mailto:?subject='+encodeURIComponent('IMAGIO project inquiry')+'&body='+encodeURIComponent(b)};
+</script></body></html>
