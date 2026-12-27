@@ -1,0 +1,16 @@
+{
+  "name": "تحدّى عقلك | Challenge Your Brain",
+  "short_name": "تحدّى عقلك",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f4ff",
+  "theme_color": "#6557e8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
