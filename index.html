@@ -29,5 +29,23 @@ section id="about"><div class="wrap"><div class="heading"><h2>عن IMAGIO</h2><p
 <option>فيديو قصير / Short video</option>
 <option>خدمة أخرى / Other</option>
 </select><textarea id="details" required placeholder="احكي لنا عن فكرتك / Tell us about your idea"></textarea><input id="email" type="email" placeholder="بريدك الإلكتروني (اختياري)"><button class="submit">جهّزي رسالة الطلب ✉️</button><small>سيتم فتح تطبيق البريد على جهازك؛ لا يتم تخزين البيانات في هذا الموقع.</small></form></div></div></section></main><footer>✦ IMAGIO Creative Digital Studio · Ideas into Digital Experiences · © 2026</footer><script>
-let en=false;document.getElementById('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('lang').textContent=en?'العربية':'English';document.querySelectorAll('[data-ar]').forEach(x=>x.textContent=en?x.dataset.en:x.dataset.ar)};document.getElementById('request').onsubmit=e=>{e.preventDefault();let b='Name: '+document.getElementById('name').value+'\nService: '+document.getElementById('service').value+'\nDetails: '+document.getElementById('details').value+'\nEmail: '+document.getElementById('email').value;location.href='mailto:?subject='+encodeURIComponent('IMAGIO project inquiry')+'&body='+encodeURIComponent(b)};
+  let en=false;
+document.getElementById('lang').onclick=()=>{
+en=!en;
+document.documentElement.lang=en?'en':'ar';
+document.documentElement.dir=en?'ltr':'rtl';
+document.getElementById('lang').textContent=en?'العربية':'English';
+document.querySelectorAll('[data-ar]').forEach(x=>x.textContent=en?x.dataset.en:x.dataset.ar)
+};
+document.getElementById('request').onsubmit=e=>{
+e.preventDefault();
+let s=document.getElementById('service').value;
+let isProduct=s.includes('شراء باقة');
+let b='Name: '+document.getElementById('name').value+
+'\nService: '+s+
+(isProduct?'\nProduct price: $3':'')+
+'\nDetails: '+document.getElementById('details').value+
+'\nEmail: '+document.getElementById('email').value;
+location.href='mailto:?subject='+encodeURIComponent('IMAGIO project inquiry')+'&body='+encodeURIComponent(b)
+};
 </script></body></html>
