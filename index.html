@@ -43,9 +43,8 @@ let s=document.getElementById('service').value;
 let isProduct=s.includes('شراء باقة');
 let b='Name: '+document.getElementById('name').value+
 '\nService: '+s+
-(isProduct?'\'\nProduct price: $3 / ₪10'
+(isProduct?'\nProduct price: $3 / ₪10':'')+
 '\nDetails: '+document.getElementById('details').value+
 '\nEmail: '+document.getElementById('email').value;
-location.href='mailto:ضعي_عنوان_Gmail_الخاص_بك_هنا?subject=='+encodeURIComponent('IMAGIO project inquiry')+'&body='+encodeURIComponent(b)
+location.href='mailto:manaromarmasoudeemanmasoud@gmail.com?subject='+encodeURIComponent('IMAGIO project inquiry')+'&body='+encodeURIComponent(b);
 };
-</script></body></html>
